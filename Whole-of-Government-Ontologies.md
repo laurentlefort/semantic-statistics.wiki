@@ -1,4 +1,5 @@
-Some ontologies for service delivery I've looked at _some links may be broken_
+Some ontologies for service delivery I've looked at.
+_Some links may be broken_
 
 **Human Services**
 
