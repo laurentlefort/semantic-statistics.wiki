@@ -16,6 +16,10 @@ Open Eligibility project http://openeligibility.org/
 * https://github.com/auntbertha/openeligibility 
 * https://creativecommons.org/2013/12/02/human-services-taxonomy/
 
+Bart Gajderowicz, Mark S. Fox, Michael Grüninger (2017) Requirements for Data-Driven Social Service Policy Evaluation http://datathatmakesadifference.com/wp-content/uploads/2017/02/Gajderowicz.pdf (slides) and http://www.eil.utoronto.ca/wp-content/uploads/smartcities/papers/gajd-iserc14.pdf (paper) 
+
+Gajderowicz, B., Fox, M. S., & Grüninger, M. G. (2018). Ontology of Social Service Needs: Perspective of a Cognitive Agent. In Proceedings of the 2018 Joint Ontology Workshops, Cognition And OntologieS+ Explainable AI (pp. 1-12). http://ceur-ws.org/Vol-2205/paper13_caos2.pdf
+
 **Data Exchange, Data Integration**
 
 Australian Department of Social Services’ new approach to grants program reporting
