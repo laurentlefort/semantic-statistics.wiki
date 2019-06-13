@@ -47,4 +47,9 @@ Jean-Marc Meunier. Ontostats : une ontologie pour aider à l’apprentissage des
 
 Jean-Marc Meunier, Myriam Lamolle , Samuel Szoniecky A ontology for sharing open educational resources: the case of statistics teaching http://www.fied.fr/_attachments/la-fied-presente-a-toronto-pour-la-conference-de-l-icde-2017-actualite/0286%2520Meunier%2520Jean-Marc-2.pdf?download=true
 
+**BIRD**
+
+Banks Integrated Reporting Dictionary
+https://banks-integrated-reporting-dictionary.eu/methodology-annex1
+> "Banks must generate a vast amount of data to comply with statistical and supervisory reporting requirements. BIRD – a new initiative of the ESCB’s Statistics Committee – should help them meet this challenging task, increasing the efficiency of their reporting systems and resulting in higher quality banking data."
 
