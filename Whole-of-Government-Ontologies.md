@@ -12,32 +12,31 @@ NHSIA conceptual model https://www.acf.hhs.gov/sites/default/files/assets/i_01_i
 
 Alliance of Information and Referral Systems (AIRS) https://github.com/airsalliance/lov 
 
-Open Eligibility project http://openeligibility.org/ (currently blocked - request pending)
-Wang & Fox (2015): "Open Eligibility Project was created to improve the accessibility of human service by classifying each type of services and categorizes them into groups. The taxonomy was created for both human services (classification of services) and human situation (classification of people). A glossary was also provided with definitions of terms used in social service. Table 2 below illustrates classifications that are related to shelters and could potentially be implemented with the ISO 37120 shelter indicators" 
-* On github https://github.com/adopta-agency/open-eligibility and https://github.com/auntbertha/openeligibility (same project?)
+Open Eligibility project http://openeligibility.org/ 
+* https://github.com/auntbertha/openeligibility 
 * https://creativecommons.org/2013/12/02/human-services-taxonomy/
 
 **Data Exchange, Data Integration**
 
 Australian Department of Social Services’ new approach to grants program reporting
 DSS DEX (Data Exchange)
-* https://dex.dss.gov.au/data-exchange-protocols/ (used as input)
-* https://dex.dss.gov.au/web_services_technical_specifications/
-* https://dex.dss.gov.au/bulk_file_upload_technical_specifications_version_1-4_-_7_nov_2016/
-* https://dex.dss.gov.au/bulk_xml_upload_errors_explanations-2/
-*https://dex.dss.gov.au/policy-guidance/dex_score_translation_matrix/
+ * https://dex.dss.gov.au/data-exchange-protocols/ (used as input)
+ * https://dex.dss.gov.au/web_services_technical_specifications/
+ * https://dex.dss.gov.au/bulk_file_upload_technical_specifications_version_1-4_-_7_nov_2016/
+ * https://dex.dss.gov.au/bulk_xml_upload_errors_explanations-2/
+ * https://dex.dss.gov.au/policy-guidance/dex_score_translation_matrix/
 
 **Core Data Models**
 
 EU core data models workshop https://joinup.ec.europa.eu/community/semic/event/workshop-core-data-models-public-administrations-12-november-2014-brussels 
 * Reviewed initiatives:
-** the library of the German XÖV Framework;
-** the data dictionary of the Dutch base registries 'Stelselcatalogus.nl';
-** the Swedish Company data model;
-** the Danish Basic Data Model;
-** the Core Data Model of the US National Information Exchange NIEM 3.2 https://release.niem.gov/niem/3.2/;
-** the vocabularies of the Japanese Infrastructure for Multilayer Interoperability (IMI); and
-** the Core Vocabularies of the ISA Programme.
+ * the library of the German XÖV Framework;
+ * the data dictionary of the Dutch base registries 'Stelselcatalogus.nl';
+ * the Swedish Company data model;
+ * the Danish Basic Data Model;
+ * the Core Data Model of the US National Information Exchange NIEM 3.2 https://release.niem.gov/niem/3.2/;
+ * the vocabularies of the Japanese Infrastructure for Multilayer Interoperability (IMI); and
+ * the Core Vocabularies of the ISA Programme.
 
 
 **Legislation**
