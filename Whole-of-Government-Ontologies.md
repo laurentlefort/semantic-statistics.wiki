@@ -43,6 +43,13 @@ EU core data models workshop https://joinup.ec.europa.eu/community/semic/event/w
  * the vocabularies of the Japanese Infrastructure for Multilayer Interoperability (IMI); and
  * the Core Vocabularies of the ISA Programme.
 
+**Countries**
+
+***San Marino***
+
+Antonella Carbonaro (2019) Linked data and semantic web technologies to model context information for policy-making
+https://www.researchgate.net/publication/333716273_Linked_data_and_semantic_web_technologies_to_model_context_information_for_policy-making
+* Ontologies: https://nicorsm.github.io/cgg-ontology/owl/
 
 **Legislation**
 
