@@ -15,6 +15,7 @@ The European NSOs using XKOS were have also been using an XML-based format known
 The [documentation](https://ec.europa.eu/eurostat/ramon/miscellaneous/documentation/message_implementations_guides/xml_schema_documentation.doc) of the CLASET XML schema is available. 
 
 The home page for XKOS is http://www.ddialliance.org/Specification/RDF/XKOS
+
 The GitHub repository for XKOS is https://github.com/linked-statistics/xkos
 
 ### Additional XKOS references
