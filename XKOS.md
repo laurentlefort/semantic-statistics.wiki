@@ -45,6 +45,9 @@ Classification explorer https://github.com/UNECE/Classification-Explorer and Cla
 
 ### What is a statistical classification, a correspondence table
 
+(2004) Neuchâtel Terminology Model Classification database object types and their attributes Version 2.1 
+https://www.dst.dk/ext/6008140099/0/ukraine/ENG_Neuchatel-Model-V2--pdf. 
+
 Neuchâtel Terminology Model: Classification database object types and their attributes Revision 2013 http://unstats.un.org/unsd/class/intercop/expertgroup/2013/AC267-9.PDF 
 * Answers to "implementations questionnaire": 14 NSOs (out of 18) using correspondence item and table
 
