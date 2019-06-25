@@ -1,9 +1,13 @@
-Welcome to the semantic-statistics wiki!
+_For an overview of Semantic Statistics ontologies and the requirements they can address see:_
+
+Evangelos Kalampokis, Dimitris Zeginis, Konstantinos Tarabanis (2019) On modeling linked open statistical data,
+Journal of Web Semantics https://doi.org/10.1016/j.websem.2018.11.002.
+_Journal version wrapping up  [earlier work on statistical linked data best practices](https://islab-uom.github.io/qbBestPractices)_
 
 ***W3C vocabularies***
 
 * RDF Data Cube
-* XKOS
+* [XKOS](https://github.com/laurentlefort/semantic-statistics/wiki/XKOS)
 
 ***DDI vocabularies***
 
