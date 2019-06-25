@@ -20,9 +20,15 @@ The GitHub repository for XKOS is https://github.com/linked-statistics/xkos
 
 ### Additional XKOS references
 
-2001 Report of DDI Concept Management and Harmonization Group https://lists.w3.org/Archives/Public/public-gld-wg/2011Sep/att-0046/Report_of_DDI_Concept_Management_and_Harmonization_Group.docx
 
-XKOS best practice: https://github.com/FranckCo/Stamina/blob/master/doc/xkos-best-practice.md SPARQL queries for XKOS content validation 
+Franck Cotton XKOS (presentation at SemStats 2013) http://semstats.org/2013/content/extending-skos-for-describing-statistical-classifications/slideshow.pdf
+
+Franck Cotton XKOS and how to use it http://eddi-conferences.eu/ocs/index.php/eddi/eddi14/paper/viewFile/152/105
+
+Franck Cotton XKOS (presented at UNECE meeting, paper) https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.40/2013/WP10.pdf
+
+XKOS best practice: https://github.com/FranckCo/Stamina/blob/master/doc/xkos-best-practice.md SPARQL queries for XKOS content validation
+ 
 Examples of XKOS in action https://github.com/FranckCo/Stamina/tree/master/src/xsl (transformation)
 
 ISTAT XKOS implementation
@@ -31,7 +37,7 @@ slides: http://semstats.org/2014/content/publishing-official-classifications-in-
 
 SemStats  2016 challenge: http://semstats.org/2016/challenge/classifications
 
-HLG Moderninsing Stats (2016) Implementing Modern Stats Standards Linked Open Metadata Design Guidelines [slides](http://www1.unece.org/stat/platform/download/attachments/125436139/LinkedOpenMetadata2016HLGWorkshop.pptx?version=1&modificationDate=1479827487346&api=v2.) and [paper](http://www1.unece.org/stat/platform/download/attachments/129172661/HLG-MOS%20-%20IMS%20Design%20Guidelines.docx?version=1&modificationDate=1483952407804&api=v2.)
+HLG Modernising Stats (2016) Implementing Modern Stats Standards Linked Open Metadata Design Guidelines [slides](http://www1.unece.org/stat/platform/download/attachments/125436139/LinkedOpenMetadata2016HLGWorkshop.pptx?version=1&modificationDate=1479827487346&api=v2.) and [paper](http://www1.unece.org/stat/platform/download/attachments/129172661/HLG-MOS%20-%20IMS%20Design%20Guidelines.docx?version=1&modificationDate=1483952407804&api=v2.)
 
 ### XKOS content consumption 
 
@@ -46,6 +52,10 @@ Neuchâtel Terminology Model: Classification database object types and their att
 
 XKOS:Covers relates to for a particular XKOS:ClassificationLevel within a particular statistical classification (SKOS:ConceptScheme) is that level exclusive and exhaustive in regard to coverage.  If I pick something that should be able to be classified, will it classified to one, and only one, SKOS:Concept which belongs to that level.  This is a common property of well defined statistical classifications - as picked up in Neuchatel and GSIM. 
 http://www1.unece.org/stat/platform/display/metis/Statistical+Classifications
+
+### What was there before XKOS?
+
+2001 Report of DDI Concept Management and Harmonization Group https://lists.w3.org/Archives/Public/public-gld-wg/2011Sep/att-0046/Report_of_DDI_Concept_Management_and_Harmonization_Group.docx
 
 # SKOS 
 
