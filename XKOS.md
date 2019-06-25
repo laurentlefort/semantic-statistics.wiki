@@ -63,10 +63,10 @@ http://www1.unece.org/stat/platform/display/metis/Statistical+Classifications
 # SKOS 
 
 The SKOS standard
-
-SKOS Core Homepage http://www.w3.org/2004/02/skos/core 
-SKOS Core Guide http://www.w3.org/TR/swbp-skos-core-guide 
-SKOS Core Vocabulary Specification http://www.w3.org/TR/swbp-skos-core-spec 
+* SKOS Core Homepage http://www.w3.org/2004/02/skos/core 
+* SKOS Core Guide http://www.w3.org/TR/swbp-skos-core-guide 
+* SKOS Core Vocabulary Specification http://www.w3.org/TR/swbp-skos-core-spec 
 
 Papers, slides authored by Antoine Isaac https://www.asist.org/wp-content/uploads/2018/09/ASISTDCMI-Webinar-Slides-10-11-2018.pdf
+
 SKOS: overview and modeling of controlled vocabularies https://www.asist.org/wp-content/uploads/2018/09/ASISTDCMI-Webinar-Slides-10-11-2018.pdf
