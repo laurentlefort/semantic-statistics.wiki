@@ -20,6 +20,7 @@ The GitHub repository for XKOS is https://github.com/linked-statistics/xkos
 
 ### Additional XKOS references
 
+2011 Report of DDI Concept Management and Harmonization Group https://lists.w3.org/Archives/Public/public-gld-wg/2011Sep/att-0046/Report_of_DDI_Concept_Management_and_Harmonization_Group.docx _DDI-RDF alliance members motivations to start working on XKOS_
 
 Franck Cotton XKOS (presentation at SemStats 2013) http://semstats.org/2013/content/extending-skos-for-describing-statistical-classifications/slideshow.pdf
 
@@ -43,22 +44,56 @@ HLG Modernising Stats (2016) Implementing Modern Stats Standards Linked Open Met
 
 Classification explorer https://github.com/UNECE/Classification-Explorer and Classification Explorer: Navigational Querying of Statistical Classifications
 
-### What is a statistical classification, a correspondence table
-
-(2004) Neuchâtel Terminology Model Classification database object types and their attributes Version 2.1 
-https://www.dst.dk/ext/6008140099/0/ukraine/ENG_Neuchatel-Model-V2--pdf. 
-
-Neuchâtel Terminology Model: Classification database object types and their attributes Revision 2013 http://unstats.un.org/unsd/class/intercop/expertgroup/2013/AC267-9.PDF 
-* Answers to "implementations questionnaire": 14 NSOs (out of 18) using correspondence item and table
-
 ### Additional notes on specific aspects of XKOS
 
 XKOS:Covers relates to for a particular XKOS:ClassificationLevel within a particular statistical classification (SKOS:ConceptScheme) is that level exclusive and exhaustive in regard to coverage.  If I pick something that should be able to be classified, will it classified to one, and only one, SKOS:Concept which belongs to that level.  This is a common property of well defined statistical classifications - as picked up in Neuchatel and GSIM. 
 http://www1.unece.org/stat/platform/display/metis/Statistical+Classifications
 
-### What was there before XKOS?
+### What is a statistical classification, a correspondence table
 
-2001 Report of DDI Concept Management and Harmonization Group https://lists.w3.org/Archives/Public/public-gld-wg/2011Sep/att-0046/Report_of_DDI_Concept_Management_and_Harmonization_Group.docx
+_The design of XKOS is motivated/influenced by formerly established best practices guidelines on Statistical classifications (see references below)_
+
+(2004) Neuchâtel Terminology Model Classification database object types and their attributes Version 2.1 
+https://www.dst.dk/ext/6008140099/0/ukraine/ENG_Neuchatel-Model-V2--pdf. 
+
+Andrew Hancock, Chair, Expert Group on International Statistical Classifications (2013) Best Practice Guidelines for Developing International Statistical Classifications https://unstats.un.org/unsd/classifications/bestpractices/Best_practice_Nov_2013.pdf
+
+Neuchâtel Terminology Model: Classification database object types and their attributes Revision 2013 http://unstats.un.org/unsd/class/intercop/expertgroup/2013/AC267-9.PDF 
+* Answers to "implementations questionnaire": 14 NSOs (out of 18) using correspondence item and table
+
+Guidelines on International Classifications for Agricultural Statistics
+http://gsars.org/wp-content/uploads/2015/12/Guidelines-for-Int-Classifications-on-Agricultural-Statistics-web.pdf
+* see sections 1 and 2 pp 1-29
+
+### Quality of statistical classifications, Statistical classifications and coding
+
+Different objectives
+* homogeneity: each classification leaf corresponds to a sampled population of comparable size
+* ease of coding: each classification leaf (and also upper nodes) are 'easy to code'
+
+It is possible to have two coupled classifications: one mostly design to acquire data (ease of coding) and one designed to support analysis. For example, for International Trade data, the classification used for coding is based on Customs [Harmonised System](https://unstats.un.org/unsd/tradekb/Knowledgebase/50018/Harmonized-Commodity-Description-and-Coding-Systems-HS) (ABS uses [AHECC](https://www.abs.gov.au/ausstats/abs@.nsf/mf/1233.0) which is derived from HS). The analysts may use other classifications mapped to it like [SITC Revision 4](https://unstats.un.org/unsd/publication/SeriesM/SeriesM_34rev4E.pdf).
+
+V. Bayram, A.H. Kroese, P. Struijs & A.J. Willeboordse (Statistics Netherlands) Model-based measures of homogeneity
+* via Eurostat RAMON - Reference And Management Of Nomenclatures - Readings in Nomenclatures https://ec.europa.eu/eurostat/ramon/other_documents/index.cfm?TargetUrl=DSP_READINGS
+
+Elizabeth Nicola Fortune (2018) Strengths and limitations of the draft classification of public health interventions in the World Health Organization’s  International Classification of Health Interventions: A developmental appraisal
+https://ses.library.usyd.edu.au/bitstream/2123/19644/1/Fortune_EN_thesis.pdf PhD Thesis, University of Sydney 
+
+Willenborg, L. (2012). Semantic networks for automatic coding. Statistics Netherlands, Discussion paper.
+https://www.cbs.nl/-/media/imported/documents/2012/28/2012-13-x10-pub.pdf
+
+### Issues associated to the Semantification of Statistical Classifications
+
+_These references can be helpful to understand the reasons behind the choice of SKOS over a solution based on OWL2 as the implementation language for the statistical classifications._
+
+A. Rector, S. Schulz, J.-M. Rodrigues, C.G. Chute, H. Solbrig (2019) On beyond Gruber: “Ontologies” in today’s biomedical information systems and the limits of OWL, Journal of Biomedical Informatics https://doi.org/10.1016/j.yjbinx.2019.100002.
+
+N. Luttenberger and J. Zedlitz (2017) Standard International Trade Classification—from Spreadsheet to OWL-2 Ontology
+https://www.econstor.eu/bitstream/10419/162172/1/SITC%20Semantification%20revised.pdf
+
+B. Parsia, T. Alsubait, J. Leo, V. Malaisé, S. Forge, M. Gregory, and A. Allen. "Lifting EMMeT to OWL getting the most from SKOS." In OWLEd 2015 http://cgi.csc.liv.ac.uk/~valli/OWLED2015/OWLED_2015_paper_9.pdf
+_It is possible to 'lift' SKOS content into OWL but this must be done with care._
+
 
 # SKOS 
 
