@@ -11,12 +11,19 @@ The XKOS specification defines:
 * how to define concepts to concepts mappings using _correspondence tables_ the way National Statistical Offices define them
 * how to add explanatory notes
 
-The European NSOs using XKOS were have also been using an XML-based format known as CLASET which is used in the backend of the RAMON server https://ec.europa.eu/eurostat/ramon/index.cfm?TargetUrl=DSP_PUB_WELC
-The [documentation](https://ec.europa.eu/eurostat/ramon/miscellaneous/documentation/message_implementations_guides/xml_schema_documentation.doc) of the CLASET XML schema is available. 
+The European NSOs using XKOS have adapted earlier work on an XML-based format known as CLASET for their publication on the Eurostat RAMON (Reference And Management Of Nomenclature) server:
+* RAMON home page: https://ec.europa.eu/eurostat/ramon/index.cfm?TargetUrl=DSP_PUB_WELC 
+* CLASET home page: https://ec.europa.eu/eurostat/ramon/miscellaneous/index.cfm?TargetUrl=DSP_CLASET_PAGE#toolbox
+
+_The CLASET home page also contains the design documentation for CLASET (different modelling notations were used at the time for it like MERISE or UML). It is worth noting that not all the features of CLASET described there have been ported into XKOS_
 
 The home page for XKOS is http://www.ddialliance.org/Specification/RDF/XKOS
 
 The GitHub repository for XKOS is https://github.com/linked-statistics/xkos
+
+Franck Cotton (INSEE) has shared some Java and XSL tools to produce XKOS (including some which use CLASET as an intermediate transformation step) via https://github.com/FranckCo/Stamina/
+
+Node.js implementation for XKOS content browsing: Classification explorer https://github.com/UNECE/Classification-Explorer and T. Gjaltema and M. Scannapieco (eds) Classification Explorer: Navigational Querying of Statistical Classifications http://ceur-ws.org/Vol-1654/article-09.pdf
 
 ### Additional XKOS references
 
@@ -28,8 +35,6 @@ Franck Cotton XKOS and how to use it http://eddi-conferences.eu/ocs/index.php/ed
 
 Franck Cotton XKOS (presented at UNECE meeting, paper) https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.40/2013/WP10.pdf
 
-XKOS best practice: https://github.com/FranckCo/Stamina/blob/master/doc/xkos-best-practice.md SPARQL queries for XKOS content validation
- 
 Examples of XKOS in action https://github.com/FranckCo/Stamina/tree/master/src/xsl (transformation)
 
 ISTAT XKOS implementation
@@ -39,10 +44,6 @@ slides: http://semstats.org/2014/content/publishing-official-classifications-in-
 SemStats  2016 challenge: http://semstats.org/2016/challenge/classifications
 
 HLG Modernising Stats (2016) Implementing Modern Stats Standards Linked Open Metadata Design Guidelines [slides](http://www1.unece.org/stat/platform/download/attachments/125436139/LinkedOpenMetadata2016HLGWorkshop.pptx?version=1&modificationDate=1479827487346&api=v2.) and [paper](http://www1.unece.org/stat/platform/download/attachments/129172661/HLG-MOS%20-%20IMS%20Design%20Guidelines.docx?version=1&modificationDate=1483952407804&api=v2.)
-
-### XKOS content consumption 
-
-Classification explorer https://github.com/UNECE/Classification-Explorer and Classification Explorer: Navigational Querying of Statistical Classifications
 
 ### Additional notes on specific aspects of XKOS
 
@@ -84,15 +85,31 @@ https://www.cbs.nl/-/media/imported/documents/2012/28/2012-13-x10-pub.pdf
 
 ### Issues associated to the Semantification of Statistical Classifications
 
-_These references can be helpful to understand the reasons behind the choice of SKOS over a solution based on OWL2 as the implementation language for the statistical classifications._
+_These references can be helpful to understand the reasons why a SKOS-based approach was preferred to an OWL2-based approach for implementing statistical classifications._
 
-A. Rector, S. Schulz, J.-M. Rodrigues, C.G. Chute, H. Solbrig (2019) On beyond Gruber: “Ontologies” in today’s biomedical information systems and the limits of OWL, Journal of Biomedical Informatics https://doi.org/10.1016/j.yjbinx.2019.100002.
+A. Rector, S. Schulz, J.-M. Rodrigues, C.G. Chute, H. Solbrig (2019) On beyond Gruber: “Ontologies” in today’s biomedical information systems and the limits of OWL, Journal of Biomedical Informatics https://doi.org/10.1016/j.yjbinx.2019.100002 
+
+A. Rector's DL 2012 keynote What’s misssing?  DLs, OWL & the Ecology of Semantic Systems or 
+“Ontologies don’t make the tea”  or “There’s more to KR than ontologies, or even logic”
+http://dl.kr.org/dl2012/files/DL-2012-Rector-keynote.pptx
 
 N. Luttenberger and J. Zedlitz (2017) Standard International Trade Classification—from Spreadsheet to OWL-2 Ontology
 https://www.econstor.eu/bitstream/10419/162172/1/SITC%20Semantification%20revised.pdf
 
 B. Parsia, T. Alsubait, J. Leo, V. Malaisé, S. Forge, M. Gregory, and A. Allen. "Lifting EMMeT to OWL getting the most from SKOS." In OWLEd 2015 http://cgi.csc.liv.ac.uk/~valli/OWLED2015/OWLED_2015_paper_9.pdf
 _It is possible to 'lift' SKOS content into OWL but this must be done with care._
+
+### Validation of XKOS classifications
+
+_No references found so far for_
+* _qSKOS extension to XKOS_
+* _SHACL constraints for XKOS_
+
+
+XKOS best practice: https://github.com/FranckCo/Stamina/blob/master/doc/xkos-best-practice.md SPARQL queries for XKOS content validation
+
+C. Mader, B. Haslhofer, and A. Isaac (2012) Finding Quality Issues in SKOS Vocabularies https://eprints.cs.univie.ac.at/3444/1/finding_skos_quality_issues.pdf (= qSkos)
+
 
 
 # SKOS 
@@ -105,3 +122,4 @@ The SKOS standard
 Papers, slides authored by Antoine Isaac https://www.asist.org/wp-content/uploads/2018/09/ASISTDCMI-Webinar-Slides-10-11-2018.pdf
 
 SKOS: overview and modeling of controlled vocabularies https://www.asist.org/wp-content/uploads/2018/09/ASISTDCMI-Webinar-Slides-10-11-2018.pdf
+
