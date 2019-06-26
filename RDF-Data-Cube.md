@@ -1,0 +1,131 @@
+## RDF Data Cube
+
+### Main specification (and related work) 
+
+2014 The RDF Data Cube Vocabulary W3C Recommendation 16 January 2014 http://www.w3.org/TR/vocab-data-cube/ 
+
+Notes: 
+* some key concepts "inherited" from SDMX are not fully re-explained in the RDF Data Cube specification (e.g. the concept of a dimension) - the authors assumed that readers have a previous knowledge of "SDMX" as a recommended best practices (read the 2009 SDMX User guide and Guidelines for DSDs)
+* relationship between QB and SCOVO / SDMX vocabularies used in the example - the reader should know that it is not required to learn the scovo bits (which are only here to explain how the working group got there): SCOVO is an earlier attempt to convert SDMX into a RDF vocabulary http://vocab.deri.ie/scovo
+*  the reader should also know that the use of SDMX vocabularies is optional
+
+### Validation
+
+2013 Validation: requirements and approach: https://www.w3.org/2001/sw/wiki/images/9/92/RDFVal_Reynolds.pdf
+
+Jena-based RDF Data Cube Validator (dependency to jena-libs 2.1.2) https://github.com/yyz1989/NoSPA-RDF-Data-Cube-Validator 
+
+No for the code but with some good examples provided: https://github.com/weso/Computex-RDF-Data-Cube-Validator (in the ABS environment, requires Scala Play 2.1)
+see also the attachments in https://lists.w3.org/Archives/Public/public-gld-comments/2013Jul/0001.html
+And the OpenCube project http://opencube-project.eu/ + http://opencube-toolkit.eu/ (and now the OpenGovIntelligence project) has developed lots of tools based on the RDF Data Cube specification
+https://github.com/opencube-toolkit: r2rm-qb aggegation
+https://github.com/OpenGovIntelligence json-qb-api-implementation
+
+http://rdfvalidator-rdfvalidation.rhcloud.com/rdfvalidator/ related to (?) this GeoKnow report http://svn.aksw.org/projects/GeoKnow/Public/D4.6.1_Quality_assessment_services_for_ESTA-LD.pdf
+
+### SDMX standards RDF Data Cube is derived from 
+
+2009 SDMX User guide https://sdmx.org/wp-content/uploads/sdmx-userguide-version2009-1-71.pdf _Document introducing the concepts of data cube, dimensions/measures, DSD ..._
+
+2013 SDMX guidelines for DSDs https://sdmx.org/wp-content/uploads/SDMX_Guidelines_for_DSDs_1.0.pdf
+
+2010 SDMX and the Semantic Web http://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.50/2010/wp.27.e.pdf _a snapshot of the ideas behind RDF Data Cube at the very beginning of its development  (only useful if interested in the linkage to what's in SDMX)_
+
+
+## RDF Data Cube examples
+
+2016: Linked Data Cubes: research results so far http://semstats.org/2016/content/linked-data-cubes-research-results-so-far/article.pdf _a good recap by OpenCube people_
+
+### Epimorphics 
+
+Epimorphics, the company of Dave Reynolds, one of the authors of the RDF Data Cube specification has shared lots of information on their UK Bathing Waters project http://environment.data.gov.uk/index.html
+* Technical doc: http://environment.data.gov.uk/bwq/doc/api-reference.html best practice used as guidance for CSIRO's work on the Linked Sensor Data Cube / ACORN-SAT project
+* Payment Data Cube https://data.gov.uk/resources/payments also by Epimorphics is another good introductory example
+the Ontology Hub view of the ontology is available:  http://tsdcoderepository/repos/abs-repos/MDMD/EDM/trunk/ontologies/tutorial/payment/payment-doc.html )
+
+### Phuse
+
+2016 PhUSE CS Semantic Technology Working Group RDF Data Cube Structure Technical Guidance September 2016 
+http://www.phusewiki.org/wiki/images/e/e0/ARM-CubeStructureTechSpec-V-1-0.pdf 
+* points to Csarven's URI patterns http://csarven.ca/linked-sdmx-data#uri-patterns
+* R-RDF Data Cube for Clinical Research & Development https://github.com/phuse-org/rrdfqbcrnd  rrdfqb  RDF data cube R interface (depends on knitr) 
+
+### Digital agenda 
+
+Digital Economy and Society Index http://digital-agenda-data.eu/datasets/desi#download
+
+Part I - The approach of DG CONNECT's digital-agenda-data repository and visualization tool
+https://circabc.europa.eu/sd/a/3c11e025-ed24-4627-9e87-a79ed8b82c9d/Session1_2_DG_CONNECT_Abruzzini-Melis_DAD_presentation_text.docx.
+
+Data: http://semantic.digital-agenda-data.eu/dataset/DESI (via ELDA API http://semantic.digital-agenda-data.eu/meta/ ) https://github.com/digital-agenda-data/rdf
+
+PWC report (also architecture) https://joinup.ec.europa.eu/sites/default/files/digital_agenda_data_tool_on_your_desktop_-_how_to.pdf
+Technical docs by Eau de web (206) http://digital-agenda-data.eu/documentation/technical-report-m6-2016 and http://digital-agenda-data.eu/documentation/deployment-manual
+
+### RDF Data Cube tools
+
+Evangelos Kalampokis,  Bill Roberts,  Areti Karamanou,  Efthimios Tambouris,  Konstantinos Tarabanis (2015) Challenges on Developing Tools for Exploiting Linked Open Data Cubes  http://ceur-ws.org/Vol-1551/article-07.pdf and http://semstats.org/2015/content/challenges-on-developing-tools-for-exploiting-linked-open-data-cubes/slideshow.pdf
+
+OpenCube project http://opencube-project.eu/ + http://opencube-toolkit.eu/ (and now the OpenGovIntelligence project) has developed lots of tools based on the RDF Data Cube specification
+* https://github.com/opencube-toolkit: r2rm-qb aggegation
+* https://github.com/OpenGovIntelligence json-qb-api-implementation
+
+OpenGovIntelligence https://github.com/OpenGovIntelligence 
+
+Swirll https://github.com/swirrl
+* https://github.com/Swirrl/cubiql
+* https://github.com/Swirrl/table2qb
+
+## RDF Data Cube extensions
+Developments on top of the RDF Data Cube vocabulary
+* W3C Data Quality vocabulary https://www.w3.org/TR/vocab-dqv/
+* QB4OLAP https://github.com/lorenae/qb4olap/wiki
+* QB4ST https://w3c.github.io/sdw/qb4st/
+* 
+
+## Cube APIs
+
+### JSON-QB-API
+
+Evangelos Kalampokis,  Bill Roberts,  Areti Karamanou,  Efthimios Tambouris,  Konstantinos Tarabanis (2015) Challenges on Developing Tools for Exploiting Linked Open Data Cubes  http://ceur-ws.org/Vol-1551/article-07.pdf and http://semstats.org/2015/content/challenges-on-developing-tools-for-exploiting-linked-open-data-cubes/slideshow.pdf
+
+Implementation: https://github.com/OpenGovIntelligence/json-qb-api-implementation 
+API-Spec (work in progress) https://github.com/OpenGovIntelligence/json-qb/blob/master/spec/old-api-spec.md 
+Table format https://github.com/OpenGovIntelligence/json-qb/blob/master/spec/table-format.md
+
+Corresponding report from OpenGovIntelligence project (November 2016) http://www.opengovintelligence.eu/downloads/deliverables/OGI_D3.2_Report_on_OpenGovIntelligence_ICT_tools_-_first_release_v1.0.pdf
+_dependency on json-stat_
+
+
+### JSON-Stat
+
+JSON-Stat https://json-stat.org/format/ 
+* https://github.com/badosa/JSON-stat 
+* http://bl.ocks.org/badosa/8c1d7f29b5a6f6ee03eb and https://www.slideshare.net/badosa/consuming-nordic-statbank-data-with-jsonstat 
+* rjstat https://cran.r-project.org/web/packages/rjstat/index.html
+
+## Cube operations (equations)
+
+### QB Equations
+
+Stefan Bischof, Andreas Harth, Benedikt Kämpgen, Axel Polleres, Patrik Schneider (2018) Enriching integrated statistical open city data by combining equational knowledge and missing value imputation https://www.sciencedirect.com/science/article/pii/S1570826817300355
+
+S. Bischof (2017) Complementary Methods for the Enrichment of Linked Data https://aic.ai.wu.ac.at/~polleres/supervised_theses/Stefan_Bischof_Dissertation_2017.pdf
+
+QB Equations ontology http://citydata.wu.ac.at/qb-equations# 
+
+### SPARQLytics
+
+Rudolf, Michael, Hannes Voigt, and Wolfgang Lehner. "SPARQLytics: Multidimensional Analytics for RDF." BTW. 2017. 
+* http://btw2017.informatik.uni-stuttgart.de/slidesandpapers/F1-12-19-short/slides.pdf
+* http://btw2017.informatik.uni-stuttgart.de/slidesandpapers/F1-12-19-short/paper_web.pdf 
+* https://github.com/javaprog/sparqlytics
+
+### VTL 2.0
+
+VTL2.0 https://sdmx.org/?page_id=5096
+* Quick guide https://ec.europa.eu/eurostat/cros/system/files/quick_guide_on_vtl_2.0_-_version_jan_2019.pdf _Concept map page 17_
+* Reference card https://ec.europa.eu/eurostat/cros/system/files/04a._vtl2.0_quick_reference_guide.pdf
+* https://github.com/eurostat/VTL 
+* VTL code lists: https://github.com/eurostat/VTL/blob/master/sample%20data
+
