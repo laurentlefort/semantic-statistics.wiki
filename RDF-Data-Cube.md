@@ -1,5 +1,5 @@
 _Note: I hope some of the content below may be useful as background information for Dan Brickley's Proposal for representing Aggregate Statistical Data (for  Schema.org)_  [tweet](https://twitter.com/danbri/status/1143503399977136128) 
-; [schema.org mailing list post](https://lists.w3.org/Archives/Public/public-schemaorg/2019Jun/0021.html) 
+; [schema.org mailing list post](https://lists.w3.org/Archives/Public/public-schemaorg/2019Jun/0021.html) [GitHub Issue](https://github.com/schemaorg/schemaorg/issues/2291)
 
 
 ## RDF Data Cube
@@ -110,6 +110,13 @@ JSON-Stat https://json-stat.org/format/
 * https://github.com/badosa/JSON-stat 
 * http://bl.ocks.org/badosa/8c1d7f29b5a6f6ee03eb and https://www.slideshare.net/badosa/consuming-nordic-statbank-data-with-jsonstat 
 * rjstat https://cran.r-project.org/web/packages/rjstat/index.html
+
+### ONS Beta API 
+
+* https://digitalblog.ons.gov.uk/2018/05/24/why-we-have-produced-a-beta-version-of-a-new-ons-api/
+
+_Noting some aspects of it are aligned with_ the Nanopublication Guidelines http://nanopub.org/guidelines/working_draft/
+
 
 ## Cube operations (equations)
 
