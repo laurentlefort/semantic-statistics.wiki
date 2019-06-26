@@ -14,14 +14,6 @@ _Journal version wrapping up  [earlier work on statistical linked data best prac
 * Disco
 * XKOS
 
-***QB Equations***
-
-Stefan Bischof, Andreas Harth, Benedikt Kämpgen, Axel Polleres, Patrik Schneider (2018) Enriching integrated statistical open city data by combining equational knowledge and missing value imputation https://www.sciencedirect.com/science/article/pii/S1570826817300355
-
-S. Bischof (2017) Complementary Methods for the Enrichment of Linked Data https://aic.ai.wu.ac.at/~polleres/supervised_theses/Stefan_Bischof_Dissertation_2017.pdf
-
-QB Equations ontology http://citydata.wu.ac.at/qb-equations# 
-
 
 ***Work at University of Toronto (GovStats, Survey o.)***
 
