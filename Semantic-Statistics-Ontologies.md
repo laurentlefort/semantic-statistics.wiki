@@ -30,6 +30,12 @@ Fox, Mark S. "The Semantics of Populations: A City Indicator Perspective." http:
 
 Katsumi, M. and Fox, M.S., (2017), “A Logical Design Pattern for Representing Change Over Time in OWL”, Proc. of the Workshop on Ontology Patterns, Vienna http://eil.mie.utoronto.ca/wp-content/uploads/2015/06/Katsumi_GuideToChange.pdf  and http://ontologydesignpatterns.org/wiki/Submissions:Change_of_Time_Varying_Entities
 
+***SORA***
+
+Lars Heling, Felix Bensmann, Benjamin Zapilko, Maribel Acosta, and York Sure-Vetter
+Building Knowledge Graphs from Survey Data: A Use Case in the Social Sciences https://pdfs.semanticscholar.org/3bf5/9361709aff815c0adbd591497b3db9b9950a.pdf
+* https://km.aifb.kit.edu/services/sora/resource/vocabulary#
+
 ***Stato***
 
 Stato (OBO foundry) and work by French professor on OntoStats
@@ -42,6 +48,7 @@ OntoStats https://github.com/samszo/OntoStats and http://gapai.univ-paris8.fr/on
 Jean-Marc Meunier. Ontostats : une ontologie pour aider à l’apprentissage des statistiques. LABMEUP – Améliorer l'éducation maintenant, Jan 2017, Paris, France. 2017,https://hal-univ-paris8.archives-ouvertes.fr/hal-01486889/file/Meunier-Ontostatsv2.pdf and https://hal-univ-paris8.archives-ouvertes.fr/hal-01565687/file/woks-web%202017%20Meunier.pdf En Francais!
 
 Jean-Marc Meunier, Myriam Lamolle , Samuel Szoniecky A ontology for sharing open educational resources: the case of statistics teaching http://www.fied.fr/_attachments/la-fied-presente-a-toronto-pour-la-conference-de-l-icde-2017-actualite/0286%2520Meunier%2520Jean-Marc-2.pdf?download=true
+
 
 **BIRD**
 
