@@ -6,13 +6,13 @@ _Journal version wrapping up  [earlier work on statistical linked data best prac
 
 ***W3C vocabularies***
 
-* RDF Data Cube
-* [XKOS](https://github.com/laurentlefort/semantic-statistics/wiki/XKOS)
+* [RDF Data Cube](https://github.com/laurentlefort/semantic-statistics/wiki/RDF-Data-Cube)
+
 
 ***DDI vocabularies***
 
 * Disco
-* XKOS
+* [XKOS](https://github.com/laurentlefort/semantic-statistics/wiki/XKOS)
 
 
 ***Work at University of Toronto (GovStats, Survey o.)***
