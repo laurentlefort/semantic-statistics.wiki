@@ -1,3 +1,7 @@
+_Note: I hope some of the content below may be useful as background information for Dan Brickley's Proposal for representing Aggregate Statistical Data (for  Schema.org)_  [tweet](https://twitter.com/danbri/status/1143503399977136128) 
+; [schema.org mailing list post](https://lists.w3.org/Archives/Public/public-schemaorg/2019Jun/0021.html) 
+
+
 ## RDF Data Cube
 
 ### Main specification (and related work) 
@@ -8,6 +12,9 @@ Notes:
 * some key concepts "inherited" from SDMX are not fully re-explained in the RDF Data Cube specification (e.g. the concept of a dimension) - the authors assumed that readers have a previous knowledge of "SDMX" as a recommended best practices (read the 2009 SDMX User guide and Guidelines for DSDs)
 * relationship between QB and SCOVO / SDMX vocabularies used in the example - the reader should know that it is not required to learn the scovo bits (which are only here to explain how the working group got there): SCOVO is an earlier attempt to convert SDMX into a RDF vocabulary http://vocab.deri.ie/scovo
 *  the reader should also know that the use of SDMX vocabularies is optional
+
+Richard Cyganiak, Simon Field, Arofan Gregory, Wolfgang Halb, Jeni Tennison (2010)
+Semantic Statistics: Bringing Together SDMX and SCOVO http://ceur-ws.org/Vol-628/ldow2010_paper03.pdf and http://events.linkeddata.org/ldow2010/slides/ldow2010-slides-cyganiak.pdf via https://twitter.com/cygri/status/1143793438850277378
 
 ### Validation
 
