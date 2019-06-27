@@ -54,25 +54,21 @@ the Ontology Hub view of the ontology is available:  http://tsdcoderepository/re
 ### Linked SDMX
 
 An XSLT-based transformation of content hosted by .Stat Web Services 
-* Linked SDMX Data http://csarven.ca/linked-sdmx-data
-* Statistical LOD cloud https://270a.info/
+* Linked SDMX Data http://csarven.ca/linked-sdmx-data and Statistical LOD cloud https://270a.info/
 * Sarven Capadisli, Sören Auer, Reinhard Riedl Towards Linked Statistical Data Analysis: paper - http://ceur-ws.org/Vol-1549/article-06.pdf and slides - http://csarven.ca/presentations/lsd-analysis/ _Best paper award at [1st Semantic Statistics workshop ISWC 2013](http://semstats.org/2013/program), Sydney_ 
 * SWH paper Sarven Capadisli, Sören Auer, Axel-Cyrille Ngonga Ngomo Linked SDMX Data http://semantic-web-journal.net/content/linked-sdmx-data _page with reviews_
 
-Where to find what:
+Multiple GitHub sub-repositories (first wave circa 2013, 2nd wave circa 2015)
 * https://github.com/csarven/linked-sdmx .xsl and data (2013) The original 270a.info demo (.xsl and data)
-* [worldbank-linkeddata](https://github.com/csarven/worldbank-linkeddata) ; [ecb-linked-data](https://github.com/csarven/ecb-linked-data) ; [abs-linked-data](https://github.com/csarven/abs-linked-data) ... 2015
-*  [270a.info.interlinks](https://github.com/csarven/270a.info.interlinks) linksets created using LIMES [stats.270a.info](https://github.com/csarven/stats.270a.info) part of 270a.info demo web site)
-* https://github.com/csarven/lsd-cube-designer Linked Statistical Data (LSD) Cube Designer http://stats.270a.info/cube-designer (2015)
-* https://github.com/csarven/sense-of-lsd-analysis Semantic Similarity and Correlation of Linked Statistical Data Analysis (2015)
-* https://github.com/csarven/lsd-analysis Interactive web application based on the R package Shiny and Shiny server
+* [worldbank-linkeddata](https://github.com/csarven/worldbank-linkeddata) ; [ecb-linked-data](https://github.com/csarven/ecb-linked-data) ; [abs-linked-data](https://github.com/csarven/abs-linked-data);  [270a.info.interlinks](https://github.com/csarven/270a.info.interlinks) linksets created using LIMES;  [stats.270a.info](https://github.com/csarven/stats.270a.info)  ...
+* [Linked Statistical Data (LSD) Cube Designer](https://github.com/csarven/lsd-cube-designer); [Semantic Similarity and Correlation of Linked Statistical Data Analysis](https://github.com/csarven/sense-of-lsd-analysis); [LSD-analysis](https://github.com/csarven/lsd-analysis) _R: Shiny/Shiny server_
 
 Example of documentation about the .Stat (SDMX) web services used by Csarven to access data 
 * http://stat.data.abs.gov.au/sdmxws/sdmx.asmx
 
 More recent documents from ".Stat community" (if you want to catchup with current status of .Stat stack)
-* .Stat suite (now open source (as posted June 24, 2019) https://siscc.org/
-* Eurostat SDMX-RI web services https://ec.europa.eu/eurostat/web/sdmx-infospace/sdmx-it-tools/sdmx-ri-web-service and https://ec.europa.eu/eurostat/web/sdmx-infospace/sdmx-it-tools
+* .Stat suite (new Beta open source - June2019) https://siscc.org/ [@sisccommunity](https://twitter.com/sisccommunity) [dotstatsuite-documentation](https://sis-cc.gitlab.io/dotstatsuite-documentation/)
+* [Eurostat SDMX-RI web services](https://ec.europa.eu/eurostat/web/sdmx-infospace/sdmx-it-tools/sdmx-ri-web-service) ; [sdmx-it-tools](https://ec.europa.eu/eurostat/web/sdmx-infospace/sdmx-it-tools)
 * SDMX Technical Standards Working Group https://github.com/sdmx-twg 
 * OECD Digital Practices and Solutions https://github.com/cis-itn-oecd
 * SDMX-JSON https://github.com/TerriaJS/terriajs/issues/1514 (TerriaJS = National Geospatial Data catalogue/map project)
