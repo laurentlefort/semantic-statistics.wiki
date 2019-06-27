@@ -13,8 +13,21 @@ Notes:
 * relationship between QB and SCOVO / SDMX vocabularies used in the example - the reader should know that it is not required to learn the scovo bits (which are only here to explain how the working group got there): SCOVO is an earlier attempt to convert SDMX into a RDF vocabulary http://vocab.deri.ie/scovo
 *  the reader should also know that the use of SDMX vocabularies is optional
 
+Discussion on W3C mailing list:
+* Why this kind of Data Structure Definition http://lists.w3.org/Archives/Public/public-gld-comments/2012Aug/0001.html
+
+### Lead up work to RDF Data Cube
+
 Richard Cyganiak, Simon Field, Arofan Gregory, Wolfgang Halb, Jeni Tennison (2010)
 Semantic Statistics: Bringing Together SDMX and SCOVO http://ceur-ws.org/Vol-628/ldow2010_paper03.pdf and http://events.linkeddata.org/ldow2010/slides/ldow2010-slides-cyganiak.pdf via https://twitter.com/cygri/status/1143793438850277378
+
+Hausenblas et al (2009) SCOVO: Using Statistics on the Web of Data https://mhausenblas.info/pubs/eswc09-inuse-scovo.pdf
+
+Draft specification, SDMX vocabularies: https://github.com/UKGovLD/publishing-statistical-data _content exported from code.google.com/p/publishing-statistical-data_
+
+Vrandecic et al (2010) Semantics of Governmental Statistics Data https://pdfs.semanticscholar.org/ef95/49c863db64c43fc4d12d71d37fe5b85f77a3.pdf
+
+Simon Field (2010) SDMX and the semantic web: implications for publishers of statistical data http://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.50/2010/wp.27.e.pdf
 
 ### Validation
 
@@ -79,6 +92,11 @@ More recent documents from ".Stat community" (if you want to catchup with curren
 * Lefort, L., Haller, A., Taylor, K., Squire, G., Taylor, P., Percival, D. and Woolf, A., 2017. The ACORN-SAT linked climate dataset. http://www.semantic-web-journal.net/content/acorn-sat-linked-climate-dataset-0 _SWJ paper (reviews)_ 
 * https://data.gov.au/dataset/ds-dga-900143f6-6582-49c5-bfd4-0838901d99c8/details 
 
+### EU LATC project work on eurostat.linked-statistics.org
+
+LATC: LOD Around-The-Clock: EU REserach project (2010-2012)
+* Publishing EuroStat as Linked Data on the Web https://github.com/LATC/EU-data-cloud/tree/master/institutions/Eurostat
+
 ### Phuse
 
 2016 PhUSE CS Semantic Technology Working Group RDF Data Cube Structure Technical Guidance September 2016 
@@ -113,11 +131,21 @@ Swirll https://github.com/swirrl
 * https://github.com/Swirrl/table2qb
 
 ## RDF Data Cube extensions
+
 Developments on top of the RDF Data Cube vocabulary
 * W3C Data Quality vocabulary https://www.w3.org/TR/vocab-dqv/
-* QB4OLAP https://github.com/lorenae/qb4olap/wiki
+* QB4OLAP (see below)
 * QB4ST https://w3c.github.io/sdw/qb4st/
-* 
+
+### QB and OLAP
+
+Etcheverry and Vaisman (2012) QB4OLAP: a Vocabulary for Business Intelligence over the Semantic
+Web http://ceur-ws.org/Vol-905/EtcheverryAndVaisman_COLD2012.pdf 
+* Extends QB with levels and aggregate functions.
+* QB4OLAP https://github.com/lorenae/qb4olap/wiki 
+
+Kämpgen and Harth (2011) Transforming Statistical Linked Data for Use in OLAP Systems http://www.aifb.kit.edu/images/2/28/Kaempgen_harth_isem11_olap.pdf I-SEMANTICS 2011
+ 
 
 ## Cube APIs
 
