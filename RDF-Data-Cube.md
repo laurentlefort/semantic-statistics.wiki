@@ -1,7 +1,6 @@
 _Note: I hope some of the content below may be useful as background information for Dan Brickley's Proposal for representing Aggregate Statistical Data (for  Schema.org)_  [tweet](https://twitter.com/danbri/status/1143503399977136128) 
 ; [schema.org mailing list post](https://lists.w3.org/Archives/Public/public-schemaorg/2019Jun/0021.html) [GitHub Issue](https://github.com/schemaorg/schemaorg/issues/2291)
 
-
 ## RDF Data Cube
 
 ### Main specification (and related work) 
@@ -66,7 +65,7 @@ the Ontology Hub view of the ontology is available:  http://tsdcoderepository/re
 
 ### Linked SDMX
 
-An XSLT-based transformation of content hosted by .Stat Web Services 
+A mix of XSLT-based transformations and bash scripts to access and transform SDMX 2.0 content hosted by .Stat Web Services.
 * Linked SDMX Data http://csarven.ca/linked-sdmx-data and Statistical LOD cloud https://270a.info/
 * Sarven Capadisli, Sören Auer, Reinhard Riedl Towards Linked Statistical Data Analysis: paper - http://ceur-ws.org/Vol-1549/article-06.pdf and slides - http://csarven.ca/presentations/lsd-analysis/ _Best paper award at [1st Semantic Statistics workshop ISWC 2013](http://semstats.org/2013/program), Sydney_ 
 * SWH paper Sarven Capadisli, Sören Auer, Axel-Cyrille Ngonga Ngomo Linked SDMX Data http://semantic-web-journal.net/content/linked-sdmx-data _page with reviews_
@@ -168,11 +167,15 @@ JSON-Stat https://json-stat.org/format/
 * http://bl.ocks.org/badosa/8c1d7f29b5a6f6ee03eb and https://www.slideshare.net/badosa/consuming-nordic-statbank-data-with-jsonstat 
 * rjstat https://cran.r-project.org/web/packages/rjstat/index.html
 
-### ONS Beta API 
+### ONS Beta API / ONS JSON LD Context (developed independently)
 
 * https://digitalblog.ons.gov.uk/2018/05/24/why-we-have-produced-a-beta-version-of-a-new-ons-api/
 
 _Noting some aspects of it are aligned with_ the Nanopublication Guidelines http://nanopub.org/guidelines/working_draft/
+
+* Leigh Dodds work on an ONS JSON LD Context (containing qb:Dimension and qb:codeList) https://github.com/ldodds/ons-metadata-examples
+
+_"number of examples demonstrating how metadata about ONS datasets can be described using standard formats and vocabularies"_
 
 
 ## Cube operations (equations)
