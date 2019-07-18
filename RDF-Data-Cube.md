@@ -26,7 +26,7 @@ Draft specification, SDMX vocabularies: https://github.com/UKGovLD/publishing-st
 
 Vrandecic et al (2010) Semantics of Governmental Statistics Data https://pdfs.semanticscholar.org/ef95/49c863db64c43fc4d12d71d37fe5b85f77a3.pdf
 
-Simon Field (2010) SDMX and the semantic web: implications for publishers of statistical data http://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.50/2010/wp.27.e.pdf
+See also SDMX standards RDF Data Cube is derived from below and [SDMX standards and ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/SDMX-standards-and-ontologies) page.
 
 ### Validation
 
@@ -46,10 +46,9 @@ http://rdfvalidator-rdfvalidation.rhcloud.com/rdfvalidator/ related to (?) this 
 
 2009 SDMX User guide https://sdmx.org/wp-content/uploads/sdmx-userguide-version2009-1-71.pdf _Document introducing the concepts of data cube, dimensions/measures, DSD ..._
 
+Simon Field (2010) SDMX and the semantic web: implications for publishers of statistical data http://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.50/2010/wp.27.e.pdf _a snapshot of the ideas behind RDF Data Cube at the very beginning of its development  (only useful if interested in the linkage to what's in SDMX)_
+
 2013 SDMX guidelines for DSDs https://sdmx.org/wp-content/uploads/SDMX_Guidelines_for_DSDs_1.0.pdf
-
-2010 SDMX and the Semantic Web http://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.50/2010/wp.27.e.pdf _a snapshot of the ideas behind RDF Data Cube at the very beginning of its development  (only useful if interested in the linkage to what's in SDMX)_
-
 
 ## RDF Data Cube examples
 
@@ -164,7 +163,6 @@ Table format https://github.com/OpenGovIntelligence/json-qb/blob/master/spec/tab
 
 Corresponding report from OpenGovIntelligence project (November 2016) http://www.opengovintelligence.eu/downloads/deliverables/OGI_D3.2_Report_on_OpenGovIntelligence_ICT_tools_-_first_release_v1.0.pdf
 _dependency on json-stat_
-
 
 ### JSON-Stat
 
