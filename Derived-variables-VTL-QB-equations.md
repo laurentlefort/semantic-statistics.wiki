@@ -54,3 +54,5 @@ September 2016
 https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2016/mtg4/PPT_31_VTL-StatDCAT-update-MC-201609.pdf
 
 Marco Pellegrino A new international standard for data validation and processing https://ec.europa.eu/eurostat/cros/system/files/Pellegrino_NTTS-2015-Pellegrino-VTL.pdf
+
+INSEE VTL tools: https://github.com/InseeFr/VTL-Tools
