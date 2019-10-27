@@ -14,6 +14,7 @@ The XKOS specification defines:
 The European NSOs using XKOS have adapted earlier work on an XML-based format known as CLASET for their publication on the Eurostat RAMON (Reference And Management Of Nomenclature) server:
 * RAMON home page: https://ec.europa.eu/eurostat/ramon/index.cfm?TargetUrl=DSP_PUB_WELC 
 * CLASET home page: https://ec.europa.eu/eurostat/ramon/miscellaneous/index.cfm?TargetUrl=DSP_CLASET_PAGE#toolbox
+* Eurostat (2004) CLASET an EDI  format for exchanging classifications  https://www.unece.org/fileadmin/DAM/stats/documents/2004/02/metis/wp.26.e.pdf (Annex 1: succinct UML model) 
 
 _The CLASET home page also contains the design documentation for CLASET (different modelling notations were used at the time for it like MERISE or UML). It is worth noting that not all the features of CLASET described there have been ported into XKOS_
 
