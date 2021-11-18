@@ -15,7 +15,7 @@ Stardog Technical Lead on how SPARQL queries work https://www.youtube.com/watch?
 
 ## Issues / Tips
 
-### ## Query can fail quickly or not even when the size of results is expected to be small	
+### Query can fail quickly or not even when the size of results is expected to be small	
 
 Stardog query plan pages
 * https://www.stardog.com/blog/how-to-read-stardog-query-plans/ 
@@ -59,7 +59,7 @@ Semaku Using VALUES clause in SPARQL to map from URIs to a code list
 
 Blog https://www.stardog.com/blog/extending-the-solution/ (would like an update of this one) 
 
-Do not include the rdf:type Class fragment in the generated query when it is not needed i.e. when the property is only used in one place in the model.	
+### Do not include the rdf:type Class fragment in the generated query when it is not needed i.e. when the property is only used in one place in the model.	
 
 (for Virtuoso users)  https://stackoverflow.com/questions/39748060/complex-sparql-query-virtuoso-performance-hints/39751134#39751134 
 
