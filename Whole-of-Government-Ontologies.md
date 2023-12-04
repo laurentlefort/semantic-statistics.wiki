@@ -1,6 +1,11 @@
 Some ontologies for service delivery I've looked at.
 _Some links may be broken_
 
+Archives New Zealand (2021) All-of-Government Ontology Options Paper July 2021
+https://assets.ctfassets.net/etfoy87fj9he/3ODxoutU0BJB3YXHArM1Ow/2849fd35639e7796f248f7b353792d17/All-of-government_ontology_options_paper.pdf
+*  A brief survey of common, relevant and widely available semantic technologies covering ontology management tools, knowledge graphs and
+auto-categorisation tools is given in Appendix E. Dr Amin Haller of the Australian National University
+
 **Human Services**
 
 Human Services Data Specification v1.0 
