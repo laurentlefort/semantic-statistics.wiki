@@ -5,9 +5,11 @@ _Information previously shared on the AGLDWG wiki https://govdex.gov.au/confluen
 * [Semantic Statistics ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Semantic-Statistics-Ontologies) 
 
 1. [RDF Data Cube](https://github.com/laurentlefort/semantic-statistics/wiki/RDF-Data-Cube)
-2.  [XKOS](https://github.com/laurentlefort/semantic-statistics/wiki/XKOS)
+2. [XKOS](https://github.com/laurentlefort/semantic-statistics/wiki/XKOS)
 3. [SDMX standards and ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/SDMX-standards-and-ontologies)
 4. [Derived variables VTL QB equations](https://github.com/laurentlefort/semantic-statistics/wiki/Derived-variables-VTL-QB-equations)
+5. [Semantic Statistics Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Semantic-Statistics-Ontologies)
+6. [SPARQL query performances](https://github.com/laurentlefort/semantic-statistics/wiki/SPARQL-query-performances)
 
 * [Whole of Government Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Whole-of-Government-Ontologies)
 
