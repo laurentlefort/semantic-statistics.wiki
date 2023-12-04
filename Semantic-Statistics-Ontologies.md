@@ -65,6 +65,8 @@ DDI Controlled vocabularies: http://www.ddialliance.org/controlled-vocabularies 
 
 ## Survey, Population ontologies
 
+[Survey Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Survey-Ontologies)
+
 ### Work at University of Toronto (GovStats, Survey o.)
 
 Survey ontology developed by the ontology research group at University of Toronto .owl: http://ontology.eil.utoronto.ca/Survey/survey.owl#  
@@ -77,15 +79,6 @@ GovStat Ontology:
 * Ontology: http://ontology.eil.utoronto.ca/govstat.owl
 
 Fox, Mark S. "The Semantics of Populations: A City Indicator Perspective." http://www.websemanticsjournal.org/index.php/ps/article/view/515/532 Web Semantics: Science, Services and Agents on the World Wide Web (2018).　
-
-Katsumi, M. and Fox, M.S., (2017), “A Logical Design Pattern for Representing Change Over Time in OWL”, Proc. of the Workshop on Ontology Patterns, Vienna http://eil.mie.utoronto.ca/wp-content/uploads/2015/06/Katsumi_GuideToChange.pdf  and http://ontologydesignpatterns.org/wiki/Submissions:Change_of_Time_Varying_Entities
-
-### SORA
-
-Lars Heling, Felix Bensmann, Benjamin Zapilko, Maribel Acosta, and York Sure-Vetter
-Building Knowledge Graphs from Survey Data: A Use Case in the Social Sciences https://pdfs.semanticscholar.org/3bf5/9361709aff815c0adbd591497b3db9b9950a.pdf
-* https://km.aifb.kit.edu/services/sora/resource/vocabulary#
-
 
 ## Base Statistical concepts 
 
