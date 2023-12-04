@@ -67,19 +67,6 @@ DDI Controlled vocabularies: http://www.ddialliance.org/controlled-vocabularies 
 
 [Survey Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Survey-Ontologies)
 
-### Work at University of Toronto (GovStats, Survey o.)
-
-Survey ontology developed by the ontology research group at University of Toronto .owl: http://ontology.eil.utoronto.ca/Survey/survey.owl#  
-* paper: Fox, M.S., and Katsumi, M., (2016), "An Ontology for Surveys", Proceedings of the Association for Survey Computing , Macer et al. (Eds.), Vol. 7. 
-* slides: http://asc.org.uk/publications/asc2016/19P%20Mark%20S%20Fox.pdf  
-* part of the ontologies published by the Enterprise Integration Laboratory http://ontology.eil.utoronto.ca/  
-
-GovStat Ontology: 
-* Pattuelli, M.C., (2003),  "The GovStat Ontology: Technical Report". Documentation: http://ontology.eil.utoronto.ca/govstat.html 
-* Ontology: http://ontology.eil.utoronto.ca/govstat.owl
-
-Fox, Mark S. "The Semantics of Populations: A City Indicator Perspective." http://www.websemanticsjournal.org/index.php/ps/article/view/515/532 Web Semantics: Science, Services and Agents on the World Wide Web (2018).　
-
 ## Base Statistical concepts 
 
 ### Stato
