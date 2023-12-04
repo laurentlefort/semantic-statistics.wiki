@@ -10,7 +10,7 @@ _Information previously shared on the AGLDWG wiki https://govdex.gov.au/confluen
 4. [Derived variables VTL QB equations](https://github.com/laurentlefort/semantic-statistics/wiki/Derived-variables-VTL-QB-equations)
 5. [Semantic Statistics Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Semantic-Statistics-Ontologies)
 6. [SPARQL query performances](https://github.com/laurentlefort/semantic-statistics/wiki/SPARQL-query-performances)
-
+7. [Survey Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Survey-Ontologies)
 8. [Data Standards for Data Collection](https://github.com/laurentlefort/semantic-statistics/wiki/Data-Standards-for-Data-Collection)
 
 * [Whole of Government Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Whole-of-Government-Ontologies)
