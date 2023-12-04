@@ -62,9 +62,12 @@ paper Fox, M.S., and Katsumi, M., (2016), "An Ontology for Surveys", Proceedings
 Slides: 19P Mark S Fox.pdf  http://asc.org.uk/publications/asc2016/19P%20Mark%20S%20Fox.pdf 
 
 Part of the ontologies published by the Enterprise Integration Laboratory http://ontology.eil.utoronto.ca/
-* Depends on GovStat Ontology ◦ Reference: Pattuelli, M.C., (2003),  "The GovStat Ontology: Technical Report".
-`* Documentation: http://ontology.eil.utoronto.ca/govstat.html`
-`* Ontology: http://ontology.eil.utoronto.ca/govstat.owl`
+
+Depends on GovStat Ontology ◦ Reference: Pattuelli, M.C., (2003),  "The GovStat Ontology: Technical Report".
+* Documentation: http://ontology.eil.utoronto.ca/govstat.html`
+* Ontology: http://ontology.eil.utoronto.ca/govstat.owl`
+
+Katsumi, M. and Fox, M.S., (2017), “A Logical Design Pattern for Representing Change Over Time in OWL”, Proc. of the Workshop on Ontology Patterns, Vienna http://eil.mie.utoronto.ca/wp-content/uploads/2015/06/Katsumi_GuideToChange.pdf  and http://ontologydesignpatterns.org/wiki/Submissions:Change_of_Time_Varying_Entities
 
 ### SORA (GESIS) Building Knowledge Graphs from Survey Data
 
