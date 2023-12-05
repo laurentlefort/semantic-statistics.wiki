@@ -16,3 +16,7 @@ _Information previously shared on the AGLDWG wiki https://govdex.gov.au/confluen
 * [Whole of Government Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Whole-of-Government-Ontologies)
 
 For pointers to Linked Statistical Data in National Statistical Offices, see [Linked Open Data in NSOs and Semantic Statistics](https://github.com/laurentlefort/data-landscape/wiki/Linked-Open-Data-in-NSOs-and-Semantic-Statistics)
+
+Other wiki pages nearby 
+* [Semantic Geospatial](https://github.com/laurentlefort/semantic-geospatial/wiki)
+* [Data landscape](https://github.com/laurentlefort/data-landscape/wiki)
