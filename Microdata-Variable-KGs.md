@@ -1,9 +1,3 @@
-### DataSet-Variable Ontology
-
-Advancing data sharing and reusability for restricted access data on theWeb: introducing the DataSet-Variable Ontology
-
-https://dl.acm.org/doi/10.1145/3587259.3627559
-
 ### Knowledge Graph for Microdata Variables  
 
 Knowledge Graph for Microdata of Statistics Netherlands https://arxiv.org/pdf/2101.07622v1.pdf   
