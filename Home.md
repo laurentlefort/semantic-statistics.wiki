@@ -13,6 +13,7 @@ _Information previously shared on the AGLDWG wiki https://govdex.gov.au/confluen
 7. [Survey Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Survey-Ontologies)
 8. [Data Standards for Data Collection](https://github.com/laurentlefort/semantic-statistics/wiki/Data-Standards-for-Data-Collection)
 9. [Microdata Variable KGs](https://github.com/laurentlefort/semantic-statistics/wiki/Microdata-Variable-KGs)
+10. [Rules for norms, Human‐like AI](https://github.com/laurentlefort/semantic-statistics/wiki/Rules-for-norms,-Human%E2%80%90like-AI)
 
 * [Whole of Government Ontologies](https://github.com/laurentlefort/semantic-statistics/wiki/Whole-of-Government-Ontologies)
 
