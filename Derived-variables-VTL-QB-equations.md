@@ -1,5 +1,10 @@
 ## Cube operations (equations)
 
+### DataSet-Variable Ontology (2023)
+
+Advancing data sharing and reusability for restricted access data on theWeb: introducing the DataSet-Variable Ontology
+https://dl.acm.org/doi/10.1145/3587259.3627559
+
 ### QB Equations
 
 Stefan Bischof, Andreas Harth, Benedikt Kämpgen, Axel Polleres, Patrik Schneider (2018) Enriching integrated statistical open city data by combining equational knowledge and missing value imputation https://www.sciencedirect.com/science/article/pii/S1570826817300355
