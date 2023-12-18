@@ -1,3 +1,16 @@
+## Theory
+
+### Logic of aggregated data
+
+Gelsema, T. (2019). The Logic of Aggregated Data. Acta Cybernetica, 24(2), 211-248.
+https://www.researchgate.net/profile/Tjalling-Gelsema/publication/337575317_The_Logic_of_Aggregated_Data
+
+Gelsema, T. (2012). The organization of information in a statistical office. Journal of Official Statistics, 28(3), 413-440.
+https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/the-organization-of-information-in-a-statistical-office.pdf 
+
+Gelsema, T., & Heuvel, G. V. D. (2023). Towards Demand-Driven On-The-Fly Statistics. Journal of Official Statistics, 39(3), 351-379.
+https://journals.sagepub.com/doi/pdf/10.2478/jos-2023-0016 
+
 ## Cube operations (equations)
 
 ### DataSet-Variable Ontology (2023)
