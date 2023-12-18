@@ -37,7 +37,9 @@ http://unsworks.unsw.edu.au/fapi/datastream/unsworks:67707/SOURCE02?view=true Ph
 
 ### Type Systems for Data Science
 
-2022 Meaningful Datatypes: Ontologically-Sound Dependent Type Systems for Data Science https://tspace.library.utoronto.ca/handle/1807/123556 
+2022 What's in a (Data) Type? Meaningful Type Safety for Data Science https://ssanner.github.io/papers/rcis22_datatype.pdf
+
+2022 Meaningful Datatypes: Ontologically-Sound Dependent Type Systems for Data Science https://tspace.library.utoronto.ca/handle/1807/123556 MASc Thesis
 
 Repository to accompany my MASc Thesis, Meaningful Datatypes: Ontologically-Sound Dependent Type Systems for Data Science https://github.com/riley-momo/MASc-Thesis---Meaningful-Datatypes
 * Census Data Ontology
