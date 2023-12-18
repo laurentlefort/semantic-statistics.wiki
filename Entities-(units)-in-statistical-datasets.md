@@ -6,6 +6,10 @@ Works by Bo Sundren https://www.researchgate.net/profile/Bo-Sundgren/publication
 "... of interest" 
 * Sundgren, B. (2010). The systems approach to official statistics. Official Statistics in Honour of Daniel Thorburn, 225-260.  https://www.researchgate.net/profile/Bo-Sundgren/publication/48546464_The_Systems_Approach_to_Official_Statistics/links/55a55f9208ae81aec91352f6/The-Systems-Approach-to-Official-Statistics.pdf 
 
+* R & D Report 1992:10. Organizing the metainformation systems of a statistical office / Bo Sundgren.  https://www.scb.se/contentassets/7c4edb581f8745e3a081e1ba9b332eb4/rnd-report-1992-10-yellow.pdf 
+* R & D Report 1992:16. Some properties of statistical information: pragmatics, semantics, and syntactics / Bo Sundgren. https://www.scb.se/contentassets/7c4edb581f8745e3a081e1ba9b332eb4/rnd-report-1992-16-yellow.pdf
+* R & D Report 1995:8. Statistical information systems in a modern society: roles, functions, and
+system designs / Bo Sundgren https://www.scb.se/contentassets/3f0c8e43a1624ffdab6f12c01445b8e0/rnd-report-1995-08-yellow.pdf
 
 Bakker, B. F., Van Rooijen, J., & Van Toor, L. (2014). The system of social statistical datasets of Statistics Netherlands: An integral approach to the production of register-based social statistics. Statistical Journal of the IAOS, 30(4), 411-424.
 https://www.cbs.nl/-/media/imported/documents/2016/53/system-of-social-statistical-datasets.pdf 
