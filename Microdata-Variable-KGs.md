@@ -35,3 +35,17 @@ Madhushi Bandara (2020) A Knowledge-Driven Data Analytics Solution Engineering (
 
 http://unsworks.unsw.edu.au/fapi/datastream/unsworks:67707/SOURCE02?view=true PhD thesis UNSW
 
+### Type Systems for Data Science
+
+2022 Meaningful Datatypes: Ontologically-Sound Dependent Type Systems for Data Science https://tspace.library.utoronto.ca/handle/1807/123556 
+
+Repository to accompany my MASc Thesis, Meaningful Datatypes: Ontologically-Sound Dependent Type Systems for Data Science https://github.com/riley-momo/MASc-Thesis---Meaningful-Datatypes
+* Census Data Ontology
+* MeTS Implementation
+* Soundness Theorem
+* Presentations 
+
+(extract) The high-level idea of dependent types is that types may depend on values or on other types. The actual formalization of dependent types comes from Martin-Lof’s intuitionistic type theory [2]. In intuitionistic type theory, Martin-Lof recognizes that while type theories of the time could represent some logical theories, they could not represent universal and existential quantification under the open-world assumption. MartinLof’s novel type theory allowed new mathematical theories and forms of logic to be expressed using two key constructs: dependent function types, and dependent pair types. Our presentation of the dependent function type is kept brief, because the technical innovations of this thesis rely solely on the dependent pair type. For a more through introduction to dependent types, we refer the reader to [17].
+* [2] Per Martin-Lof and Giovanni Sambin. ¨ Intuitionistic type theory, volume 9. Bibliopolis Naples, 1984 https://archive-pml.github.io/martin-lof/pdfs/Bibliopolis-Book-retypeset-1984.pdf 
+* [17] Andres Loh, Conor McBride, and Wouter Swierstra. A tutorial implementation of a dependently typed lambda calculus. Fundamenta informaticae, 102(2):177–207, 2010 https://www.andres-loeh.de/LambdaPi/LambdaPi.pdf 
+
