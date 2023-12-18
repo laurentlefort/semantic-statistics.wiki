@@ -11,6 +11,10 @@ https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/the-organizati
 Gelsema, T., & Heuvel, G. V. D. (2023). Towards Demand-Driven On-The-Fly Statistics. Journal of Official Statistics, 39(3), 351-379.
 https://journals.sagepub.com/doi/pdf/10.2478/jos-2023-0016 
 
+also author of 
+
+Gelsema (ed.) A study of VTL https://ec.europa.eu/eurostat/cros/system/files/a_study_of_VTL-2015-11-06.pdf
+
 ## Cube operations (equations)
 
 ### DataSet-Variable Ontology (2023)
