@@ -1,6 +1,11 @@
-### Modelling
+### Modelling and objects/entities/units
 
-Work by Bo Sundren - papers on his sites.google.com website no longer available? 
+Works by Bo Sundren https://www.researchgate.net/profile/Bo-Sundgren/publications - papers on his sites.google.com website no longer available? 
+* 1995 UNECE Guidelines for the Modelling of Statistical Data and Metadata https://www.researchgate.net/publication/246809323_Meta-Information_in_Statistical_Agencies 
+* 1991 Bengt Rosén and Bo Sundgren DOCUMENTATION FOR REUSE OF MICRODATA FROM THE SURVEYS CARRIED OUT BY STATISTICS SWEDEN https://www.researchgate.net/profile/Bo-Sundgren/publication/305161461_A_proposal_for_a_survey-oriented_metainformation_system/links/5ab240640f7e9b4897c47d24/A-proposal-for-a-survey-oriented-metainformation-system (ignoring the title mismatch) 
+"... of interest" 
+* Sundgren, B. (2010). The systems approach to official statistics. Official Statistics in Honour of Daniel Thorburn, 225-260.  https://www.researchgate.net/profile/Bo-Sundgren/publication/48546464_The_Systems_Approach_to_Official_Statistics/links/55a55f9208ae81aec91352f6/The-Systems-Approach-to-Official-Statistics.pdf 
+
 
 Bakker, B. F., Van Rooijen, J., & Van Toor, L. (2014). The system of social statistical datasets of Statistics Netherlands: An integral approach to the production of register-based social statistics. Statistical Journal of the IAOS, 30(4), 411-424.
 https://www.cbs.nl/-/media/imported/documents/2016/53/system-of-social-statistical-datasets.pdf 
