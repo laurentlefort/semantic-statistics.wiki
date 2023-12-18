@@ -76,4 +76,7 @@ https://docs.stardog.com/operating-stardog/database-administration/managing-quer
 
 Semaku Using COALESCE and IF in SPARQL for nested If..Then..Else statements
 
+### Property graphs queries
+
+Fejza, A. (2023). On the Optimization of Recursive Plan Enumeration with an Application to Property Graph Queries (Doctoral dissertation, Université Grenoble Alpes https://theses.hal.science/tel-04128256/file/FEJZA_2023_archivage.pdf 
 
